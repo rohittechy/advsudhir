@@ -1,72 +1,315 @@
 {% load static %}
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Vakil-Desk | Legal Solutions</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="{% static 'css/index.css' %}">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<head>
+
+<meta charset="UTF-8">
+<title>Adv. Sudhir Kumar Sharma & Associates</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="{% static 'css/index.css' %}">
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
 </head>
+
 <body>
 
+<!-- HEADER -->
+
 <header>
-    <div class="logo">Vakil-Desk</div>
-    <nav>
-        <a href="#">Home</a>
-        <a href="#">Practice Areas</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
-    </nav>
+
+<div class="logo">Adv. Sudhir Kumar Sharma & Associates</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#practice">Practice Areas</a>
+<a href="#services">Legal Services</a>
+<a href="#contact">Contact</a>
+</nav>
+
 </header>
 
+
+<!-- HERO SECTION -->
+
 <section class="hero">
-    <div class="hero-text">
-        <h1>Professional Legal Guidance You Can Trust</h1>
-        <p>
-            Vakil-Desk delivers strategic legal solutions with integrity and precision.
-            We stand by your side in every legal matter — from consultation to courtroom.
-        </p>
-        <a href="#" class="btn-primary">Book Consultation</a>
-    </div>
+
+<div class="hero-container">
+
+<div class="hero-text">
+
+<h1>Professional Legal Guidance You Can Trust</h1>
+
+<p>
+Experienced legal representation before Rajasthan High Court,
+Debts Recovery Tribunal, Consumer Courts, and District Courts.
+</p>
+
+<a href="https://wa.me/919887434863" class="btn-primary">
+Book Consultation
+</a>
+
+</div>
+
+
+<div class="hero-image">
+
+<img src="{% static 'images/advocate.png' %}" alt="Advocate Sudhir Kumar Sharma">
+
+</div>
+
+</div>
+
 </section>
 
-<section class="services">
-    <h2>Our Practice Areas</h2>
-    <div class="service-grid">
-        <div class="card">
-            <h3>Criminal Law</h3>
-            <p>Expert defense and representation in criminal proceedings.</p>
-        </div>
-        <div class="card">
-            <h3>Family Law</h3>
-            <p>Divorce, custody, and sensitive family matters handled with care.</p>
-        </div>
-        <div class="card">
-            <h3>Corporate Law</h3>
-            <p>Legal compliance and advisory for businesses and startups.</p>
-        </div>
-        <div class="card">
-            <h3>Property Law</h3>
-            <p>Property disputes, agreements, and documentation support.</p>
-        </div>
-    </div>
+
+
+<!-- EXPERIENCE -->
+
+<section class="experience">
+
+<div class="exp-container">
+
+<div class="exp-box">
+<h3>17+</h3>
+<p>Years of Legal Experience</p>
+</div>
+
+<div class="exp-box">
+<h3>500+</h3>
+<p>Criminal Trials Conducted</p>
+</div>
+
+<div class="exp-box">
+<h3>High Court</h3>
+<p>Regular Appearances</p>
+</div>
+
+<div class="exp-box">
+<h3>DRT</h3>
+<p>Financial Recovery Matters</p>
+</div>
+
+</div>
+
 </section>
 
-<section class="about">
-    <h2>Why Vakil-Desk?</h2>
-    <p>
-        With strong courtroom experience and client-focused representation,
-        Vakil-Desk ensures clarity, transparency, and result-oriented advocacy.
-        Your justice is our priority.
-    </p>
+
+
+<!-- ABOUT -->
+
+<section id="about" class="about">
+
+<div class="about-container">
+
+<div class="about-image">
+
+<img src="{% static 'images/advocate.png' %}" alt="Advocate Sudhir Kumar Sharma">
+
+</div>
+
+
+<div class="about-text">
+
+<h2>Advocate Sudhir Kumar Sharma</h2>
+
+<p>
+Advocate Sudhir Kumar Sharma is a practicing lawyer with over
+<strong>17 years of experience</strong> in civil, criminal,
+and financial litigation.
+</p>
+
+<p>
+He regularly represents clients before the
+<strong>Rajasthan High Court (Jaipur Bench), Debts Recovery Tribunal,
+Consumer Forums, State Commission, and District Courts.</strong>
+</p>
+
+<p>
+He has successfully conducted more than
+<strong>500 criminal trials</strong> and handled complex civil and
+financial disputes.
+</p>
+
+<p>
+<strong>Bar Enrollment:</strong> R/1537/07
+</p>
+
+</div>
+
+</div>
+
 </section>
+
+
+
+<!-- PRACTICE AREAS -->
+
+<section id="practice" class="services">
+
+<h2>Areas of Legal Practice</h2>
+
+<div class="service-grid">
+
+<div class="card">
+<h3>Civil Litigation</h3>
+<p>Declaration suits, partition disputes and recovery of money.</p>
+</div>
+
+<div class="card">
+<h3>Criminal Litigation</h3>
+<p>Defense and representation in criminal proceedings.</p>
+</div>
+
+<div class="card">
+<h3>Motor Accident Claims</h3>
+<p>Representation before Motor Accident Claims Tribunal.</p>
+</div>
+
+<div class="card">
+<h3>Consumer Disputes</h3>
+<p>Consumer complaint representation before District and State Commission.</p>
+</div>
+
+<div class="card">
+<h3>Cheque Bounce Cases</h3>
+<p>Negotiable Instruments Act Section 138 litigation.</p>
+</div>
+
+<div class="card">
+<h3>Debt Recovery</h3>
+<p>Cases before Debts Recovery Tribunal and SARFAESI matters.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="testimonials">
+
+<h2>Client Testimonials</h2>
+
+<div class="testimonial-grid">
+
+<div class="testimonial-card">
+<p>
+"Advocate Sudhir Sharma handled my property dispute with professionalism and clarity. Highly recommended."
+</p>
+<h4>— Rajesh Mehta</h4>
+</div>
+
+<div class="testimonial-card">
+<p>
+"Excellent representation in my consumer court matter. Very knowledgeable and supportive."
+</p>
+<h4>— Anjali Verma</h4>
+</div>
+
+<div class="testimonial-card">
+<p>
+"Professional and experienced lawyer. Guided me successfully through a complex legal case."
+</p>
+<h4>— Sunil Gupta</h4>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- LEGAL SERVICES -->
+
+<section id="services" class="services">
+
+<h2>Legal Drafting & Advisory</h2>
+
+<div class="service-grid">
+
+<div class="card">
+<h3>Legal Agreements</h3>
+<p>Drafting of sale deeds, rent agreements, wills and power of attorney.</p>
+</div>
+
+<div class="card">
+<h3>Property Verification</h3>
+<p>Legal title verification and property due diligence.</p>
+</div>
+
+<div class="card">
+<h3>Legal Consultation</h3>
+<p>Professional legal advice for civil, criminal and financial disputes.</p>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- COURTS -->
+
+<section class="courts">
+
+<h2>Courts & Tribunals</h2>
+
+<ul>
+
+<li>Rajasthan High Court (Jaipur Bench)</li>
+<li>Debts Recovery Tribunal (DRT)</li>
+<li>Consumer Disputes Redressal Forums</li>
+<li>State Consumer Commission</li>
+<li>District & Sessions Courts</li>
+
+</ul>
+
+</section>
+
+
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+
+<h2>Contact</h2>
+
+<p><strong>Advocate:</strong> Sudhir Kumar Sharma</p>
+<p><strong>Bar Enrollment:</strong> R/1537/07</p>
+<p><strong>Phone:</strong> 9887434863</p>
+<p><strong>Email:</strong> sudhiryoungguns@gmail.com</p>
+
+<h3>Office Address</h3>
+
+<p>
+Lawyers Chamber No. 116 <br>
+District & Session Court, Banipark <br>
+Jaipur, Rajasthan, India
+</p>
+
+<iframe
+src="https://maps.google.com/maps?q=District%20Court%20Banipark%20Jaipur&t=&z=13&ie=UTF8&iwloc=&output=embed"
+width="100%"
+height="300">
+</iframe>
+
+</section>
+
+
+
+<!-- FOOTER -->
 
 <footer>
-    © 2026 Vakil-Desk. All Rights Reserved.
+
+© 2026 Adv. Sudhir Kumar Sharma & Associates
+
 </footer>
 
+
+
 <script src="{% static 'js/index.js' %}"></script>
+
 </body>
+
 </html>
